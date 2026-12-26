@@ -12,10 +12,16 @@
 4課題を続けて実施します。最後に **結果をダウンロード** を選ぶと、全課題の結果が1つのCSVファイルに保存されます。
 
 **1課題だけ実施する**<br>
-[タスク1](https://ryuya-dot-com.github.io/Audio_Discrimination/pitch_discrimination/) · [タスク2](https://ryuya-dot-com.github.io/Audio_Discrimination/formant_discrimination/) · [タスク3](https://ryuya-dot-com.github.io/Audio_Discrimination/duration_discrimination/) · [タスク4](https://ryuya-dot-com.github.io/Audio_Discrimination/risetime_discrimination/)<br>
 各課題の終了時にCSVのダウンロードが自動で始まります。
 
-測定対象を参加者に伏せる場合は、**統合版の開始リンクだけ**を共有してください。単独版のURLとタブ名、このページの研究者向け情報には課題名が含まれます。
+| 単独版 | 操作手順と測定条件 |
+| --- | --- |
+| [タスク1を開始](https://ryuya-dot-com.github.io/Audio_Discrimination/pitch_discrimination/) | [タスク1の使い方](https://github.com/Ryuya-dot-com/Audio_Discrimination/blob/main/pitch_discrimination/README.md) |
+| [タスク2を開始](https://ryuya-dot-com.github.io/Audio_Discrimination/formant_discrimination/) | [タスク2の使い方](https://github.com/Ryuya-dot-com/Audio_Discrimination/blob/main/formant_discrimination/README.md) |
+| [タスク3を開始](https://ryuya-dot-com.github.io/Audio_Discrimination/duration_discrimination/) | [タスク3の使い方](https://github.com/Ryuya-dot-com/Audio_Discrimination/blob/main/duration_discrimination/README.md) |
+| [タスク4を開始](https://ryuya-dot-com.github.io/Audio_Discrimination/risetime_discrimination/) | [タスク4の使い方](https://github.com/Ryuya-dot-com/Audio_Discrimination/blob/main/risetime_discrimination/README.md) |
+
+測定対象を参加者に伏せる場合は、**統合版の開始リンクだけ**を共有してください。単独版のURLやタブ名、各課題のガイド、このページの研究者向け情報には課題名が含まれます。
 
 ## 使い方
 
